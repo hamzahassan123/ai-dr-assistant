@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables (Crucial for DB passwords and LLM API keys!)
+.env
+.env.local
+
+# Databases & local configs
+*.db
+*.sqlite
+.vscode/
+.idea/
