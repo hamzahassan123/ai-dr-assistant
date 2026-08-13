@@ -18,3 +18,7 @@ __pycache__/
 *.sqlite
 .vscode/
 .idea/
+
+*.egg-info/
+.venv/
+__pycache__/
